@@ -1,0 +1,170 @@
+.gate {
+  width: min(390px, 94vw);
+  margin: auto;
+  padding: 32px;
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 16px 56px #20213a0d;
+  background: var(--panel);
+}
+.gate button {
+  width: 100%;
+  justify-content: center;
+}
+.kpis,
+.stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+.kpis > div,
+.stages > div,
+.flowstep {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 18px;
+  background: var(--soft);
+}
+.kpis strong {
+  font-size: 24px;
+  letter-spacing: -1px;
+}
+.stages > div .status {
+  margin-right: 8px;
+}
+.stages .prose {
+  font-size: 13px;
+}
+.flowstep {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0;
+}
+.projectbar {
+  padding: 10px 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.projectbar p {
+  max-height: 76px;
+  overflow: auto;
+}
+.docbody {
+  padding: 24px 0;
+}
+.docbody .prose {
+  font-size: 15px;
+  line-height: 2;
+}
+.choices.files {
+  max-height: 340px;
+}
+blockquote {
+  background: var(--soft);
+  margin: 12px 0;
+  padding: 6px 10px;
+  border-left: 3px solid var(--line);
+  font-size: 13px;
+}
+.props > .inline {
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+.props .section {
+  margin-top: 17px;
+}
+.props .muted {
+  font-size: 12px;
+  gap: 6px;
+}
+.props small {
+  overflow-wrap: anywhere;
+}
+.sideitem .av {
+  margin-right: 0;
+}
+.props > .section:first-child {
+  margin-top: 0;
+}
+@media (max-width: 700px) {
+  .stages {
+    grid-template-columns: 1fr;
+  }
+  .kpis {
+    gap: 5px;
+  }
+  .kpis > div {
+    padding: 8px;
+  }
+  .kpis strong {
+    font-size: 19px;
+  }
+  .kpis p {
+    font-size: 11px;
+  }
+  .projectbar {
+    padding: 8px 12px;
+  }
+  .flowstep {
+    padding: 8px;
+  }
+  .props {
+    max-width: 88vw;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+:root[data-theme='auto'] {
+  color-scheme: light dark;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+dialog {
+  background: var(--panel);
+  color: inherit;
+}
+.conflict {
+  padding: 16px;
+  border-radius: 10px;
+  background: light-dark(#fff9ee, #30291f);
+  border: 1px solid light-dark(#f3dab8, #664c2d);
+  margin: 14px 0;
+}
+.conflict .prose {
+  background: var(--panel);
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.conflict .ref {
+  display: inline-flex;
+}
+.conflict .section {
+  margin-top: 12px;
+}
+.conflict + label {
+  margin-top: 12px;
+}
+.props .inline,
+.result .inline {
+  flex-wrap: wrap;
+}
+.stages > div,
+.line > .grow,
+.kpis > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.flowstep button {
+  justify-self: start;
+}
+[disabled] {
+  cursor: default;
+}

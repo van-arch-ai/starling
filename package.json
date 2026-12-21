@@ -1,0 +1,24 @@
+{
+  "name": "starling",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test:studio":"python test/studio_ui.py",
+    "test:load":"node --experimental-transform-types test/load.mjs",
+    "test:platform": "python test/platform_ui.py",
+    "test:ui": "python test/ui.py",
+    "format": "prettier --write server.mjs cli.mjs mcp.mjs maintenance.mjs app/*.mjs web/*.js web/*.html web/*.css test/*.mjs docs/checks/*.mjs",
+    "start": "node --experimental-transform-types server.mjs",
+    "test": "node --experimental-transform-types --test test/*.test.mjs docs/checks/*.test.mjs"
+  },
+  "dependencies": {
+    "lucide": "0.468.0"
+  },
+  "devDependencies": {
+    "prettier": "3.5.3"
+  }
+}

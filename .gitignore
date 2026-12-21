@@ -1,0 +1,16 @@
+node_modules/
+.starling/
+__pycache__/
+.env
+.env.*
+!.env.example
+tmp/
+*.log
+coverage/
+dist/
+starling-*-source.zip
+*.local.json
+*.sqlite*
+
+desktop/bin/
+starling-*-windows-x64.zip
